@@ -107,19 +107,16 @@ public class SafeInput {
         {
             System.out.print("\n" +prompt + ": ");
 
-            if(pipe.hasNextLine()){
-                s = pipe.nextLine();
+            s = pipe.nextLine();
 
-                if(s.equalsIgnoreCase("Y")){
-                    val = true;
-                    r = false;
-                }else if(s.equalsIgnoreCase("N")){
-                    val = false;
-                    r = false;
-                }
-            }else{
-                pipe.nextLine();
+            if(s.equalsIgnoreCase("Y")){
+                val = true;
+                r = false;
+            }else if(s.equalsIgnoreCase("N")){
+                val = false;
+                r = false;
             }
+
         }while(r);
 
         return val;
