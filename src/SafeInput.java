@@ -142,4 +142,36 @@ public class SafeInput {
 
         return s;
     }
+
+    public static void prettyHeader(String msg){
+        //Top of header
+
+        for(int i = 0; i <= 59; i++){
+            System.out.print("*");
+        }
+        System.out.print("\n");
+
+        int padding = 54 - msg.length();
+        int left = padding / 2;
+        int right = padding - left;
+
+        System.out.print("***");
+
+        for(int i = 0; i < left; i++){
+            System.out.print(" ");
+        }
+
+        System.out.print(msg);
+
+        for(int i = 0; i < right; i++){
+            System.out.print(" ");
+        }
+
+        System.out.print("***\n");
+
+        for(int i = 0; i <= 59; i++){
+            System.out.print("*");
+        }
+
+    }
 }
